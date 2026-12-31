@@ -267,9 +267,6 @@ export const generatePDF = async (req: any, res: express.Response) => {
         const templateConfig = {
             // eslint-disable-next-line object-shorthand
             data: data,
-            // eslint-disable-next-line max-len
-            formatters:
-                '{"myFormatter":"_function_myFormatter|function(data) { return data.slice(1); }","myOtherFormatter":"_function_myOtherFormatter|function(data) {return data.slice(2);}"}',
             options: {
                 cacheReport: false,
                 convertTo: "pdf",
